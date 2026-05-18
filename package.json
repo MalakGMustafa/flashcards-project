@@ -1,0 +1,31 @@
+{
+  "name": "flashcards-project",
+  "version": "1.0.0",
+  "description": "flashcards application with tooling and testing",
+  "type": "module",
+  "scripts": {
+    "gulp": "gulp",
+    "test": "mocha"
+  },
+  "keywords": [
+    "javascript",
+    "testing",
+    "frontend"
+  ],
+  "author": "malak",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "chai": "^6.2.2",
+    "cypress": "^15.15.0",
+    "eslint": "^10.4.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.6.0",
+    "gulp": "^5.0.1",
+    "gulp-cli": "^3.1.0",
+    "gulp-shell": "^0.8.0",
+    "mocha": "^11.7.5",
+    "parcel": "^2.16.4",
+    "prettier": "^3.8.3"
+  }
+}
