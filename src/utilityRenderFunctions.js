@@ -4,7 +4,7 @@
 // This file contains a number of helper functions that create DOM elements.
 // These functions help prevent code repetition.
 // While the functions are mostly correct, there are some errors, the code is messy and hard to read.
-// Add configuration with ESLint for rules that disallow 'var', unused variables, require a semicolon  
+// Add configuration with ESLint for rules that disallow 'var', unused variables, require a semicolon
 // and at least two other rules: https://eslint.org/docs/latest/rules/
 // Use ESLint to identify the errors and Prettier to format the code.
 
@@ -18,26 +18,26 @@ const createElement = (elementType, text) => {
 
 //Creates images with alt
 const createImage = (url, alt) => {
-  const img = document.createElement('img');
+  const img = document.createElement("img");
 
   img.src = url;
-  img.alt == alt;
+  img.alt = alt;
 
   return img;
-}
+};
 
 // Create a header element with specified text and data attribute
 const createHeader = (headerType, text, dataCy) => {
   const header = document.createElement(headerType);
 
-  header.textContent = text; 
-  header.setAttribute("data-cy", dataCy); 
-  
-  return header; 
-}
+  header.textContent = text;
+  header.setAttribute("data-cy", dataCy);
+
+  return header;
+};
 
 // Create a button that toggles the visibility of the form
-const createToggleButton = (text, element) => { 
+const createToggleButton = (text, element) => {
   const button = document.createElement("button");
 
   button.textContent = text;
@@ -54,8 +54,8 @@ const createToggleButton = (text, element) => {
 const createLabel = (text, htmlFor) => {
   const label = document.createElement("label");
 
-   label.textContent = text;
-   label.setAttribute("for", htmlFor);
+  label.textContent = text;
+  label.setAttribute("for", htmlFor);
 
   return label;
 };
@@ -63,20 +63,19 @@ const createLabel = (text, htmlFor) => {
 // Helper function to create an input element
 const createInput = (name) => {
   const input = document.createElement("input");
-  
+
   input.name = name;
   input.id = name;
 
   return input;
 };
 
-
 const createSubmitButton = (value) => {
   const submit = document.createElement("input");
 
   submit.type = "submit";
   submit.value = value;
-  
+
   return submit;
 };
 
